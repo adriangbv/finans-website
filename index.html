@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto padrão</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-warning navbar-dark">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="img/logo.png" alt="Logo" class="logo" width="200px">
+            </a>
+
+            <!-- Botão Hamburguer -->
+            <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuNavbar" aria-controls="menuNavbar" aria-expanded="false"
+                aria-label="Alternar navegação">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menus -->
+            <div class="collapse navbar-collapse" id="menuNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-black fw-semibold" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-black fw-semibold" href="#">Recursos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-black fw-semibold" href="#">Benefícios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-black fw-semibold" href="#">Preços</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 fw-bold">
+                        <a href="#" class="btn btn-light">
+                            Entrar
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área Principal -->
+    <section class="bg-warning">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Lado Esquerdo -->
+                <div class="col-lg-6 text-white">
+
+                    <h1 class="display-4 fw-bold">
+                        Suas contas descomplicadas
+                    </h1>
+
+                    <p class="lead mt-3">
+                        Usado por mais de 1 milhão de pessoas, o Finans é uma ferramenta
+                        online que vai facilitar sua vida financeira.
+                    </p>
+
+                    <!-- Input Group -->
+                    <div class="input-group mt-4 mb-4">
+                        <input type="email" class="form-control" placeholder="Seu e-mail">
+
+                        <button class="btn btn-primary" type="button">
+                            Cadastre-se
+                        </button>
+                    </div>
+
+                    <!-- Plataformas -->
+                    <div class="d-flex align-items-center  gap-2">
+                        <span class="fw-semibold">
+                            Disponível para
+                        </span>
+                        <!-- Android -->
+                        <button class="btn btn-outline-light">
+                            <i class="bi bi-android2"></i>
+                        </button>
+                        <!-- Apple -->
+                        <button class="btn btn-outline-light">
+                            <i class="bi bi-apple"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Lado Direito -->
+                <div class="col-lg-6 text-center mt-5 mt-lg-0">
+
+                    <img src="img/capa-mulher.png" alt="Imagem Principal" class="img-fluid">
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Conteúdo -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Textos -->
+                <div class="col-lg-6">
+
+                    <h2 class="fw-bold mb-3">
+                        Saiba para onde vai o seu dinheiro
+                    </h2>
+
+                    <p class="lead">
+                        Com o Finans, você categoriza todos os seus lançamentos.
+                        Com gráficos simples, você sabe de onde vem e para onde
+                        vai o seu dinheiro.
+                    </p>
+
+                    <a href="#" class="btn btn-primary">
+                        Veja mais
+                    </a>
+
+                </div>
+
+                <!-- Imagem -->
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+
+                    <img src="img/saiba.png" alt="Controle Financeiro" class="img-fluid">
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Seção Conteúdo 2 -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Imagem -->
+                <div class="col-lg-6 text-center mb-4 mb-lg-0">
+
+                    <img src="img/juros.png" alt="Economize Dinheiro" class="img-fluid">
+
+                </div>
+
+                <!-- Textos -->
+                <div class="col-lg-6">
+
+                    <h2 class="fw-bold mb-3">
+                        Pare de pagar juros e economize
+                    </h2>
+
+                    <p class="lead">
+                        Manter as contas em dia é sempre um problema?
+                        O Finans avisa você. Receba alertas de contas
+                        a pagar e a receber!
+                    </p>
+
+                    <a href="#" class="btn btn-primary">
+                        Veja mais
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Recursos -->
+    <section class="bg-light py-5">
+        <div class="container">
+
+            <div class="row text-center">
+
+                <!-- Coluna 1 -->
+                <div class="col-md-4 mb-4">
+
+                    <img src="img/facil.png" alt="Fácil de usar" class="img-fluid mb-3">
+
+                    <h3 class="h4">
+                        Fácil de usar
+                    </h3>
+
+                    <p>
+                        O Finans vai além do básico e permite que você faça
+                        controles incríveis, essenciais para suas finanças.
+                        Simples como tem que ser.
+                    </p>
+
+                </div>
+
+                <!-- Coluna 2 -->
+                <div class="col-md-4 mb-4">
+
+                    <img src="img/economize.png" alt="Economize tempo" class="img-fluid mb-3">
+
+                    <h3 class="h4">
+                        Economize tempo
+                    </h3>
+
+                    <p>
+                        Tempo é dinheiro! Em segundos, você tem tudo sob
+                        controle e aproveita seu tempo com o que realmente
+                        importa para você.
+                    </p>
+
+                </div>
+
+                <!-- Coluna 3 -->
+                <div class="col-md-4 mb-4">
+
+                    <img src="img/suporte.png" alt="Suporte amigo" class="img-fluid mb-3">
+
+                    <h3 class="h4">
+                        Suporte amigo
+                    </h3>
+
+                    <p>
+                        Dúvidas? Perguntas? Nosso suporte super legal ajuda
+                        você! Estamos aqui para resolver seus problemas e
+                        deixar sua vida bem mais fácil.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-4 bg-warning">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Menu -->
+                <div class="col-md-6 text-center text-md-start">
+
+                    <a href="#" class="text-decoration-none me-3 text-dark fw-bold">
+                        Home
+                    </a>
+
+                    <a href="#" class="text-decoration-none me-3 text-dark fw-bold">
+                        Recursos
+                    </a>
+
+                    <a href="#" class="text-decoration-none me-3 text-dark fw-bold">
+                        Benefícios
+                    </a>
+
+                    <a href="#" class="text-decoration-none text-dark fw-bold">
+                        Preços
+                    </a>
+
+                </div>
+
+                <!-- Redes Sociais -->
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+
+                    <a href="#" class="text-decoration-none me-3">
+                        <i class="bi bi-instagram fs-4 text-dark fw-bold"></i>
+                    </a>
+
+                    <a href="#" class="text-decoration-none me-3">
+                        <i class="bi bi-youtube fs-4 text-dark fw-bold"></i>
+                    </a>
+
+                    <a href="#" class="text-decoration-none">
+                        <i class="bi bi-facebook fs-4 text-dark fw-bold"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
